@@ -1,0 +1,12 @@
+ultralytics==8.4.236
+torch
+torchvision
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+Pillow
+tqdm
+requests
+jupyter

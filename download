@@ -1,0 +1,13 @@
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+# veri seti, ağırlıklar ve eğitim çıktıları
+*.tar
+*.zip
+*.pt
+*.npz
+rugd_raw/
+rugd_cache/
+rugd_cls/
+rugd_sonuclar_v2/
+runs/
