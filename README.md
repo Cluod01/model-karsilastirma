@@ -1,3 +1,9 @@
+<div align="center">
+
+<b>🇹🇷 Türkçe</b> | <a href="./README.en.md">🇬🇧 English</a>
+
+</div>
+
 # RUGD Arazi Sınıflandırma: YOLO26n-cls, ResNet-50 ve ViT-B/16
 
 RUGD veri setindeki arazi görüntülerinin baskın yüzey sınıfına göre sınıflandırılması ve üç mimarinin aynı koşullarda karşılaştırılması. Bitirme projesi, Elektrik Elektronik Mühendisliği, Bilecik Şeyh Edebali Üniversitesi.
